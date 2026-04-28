@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="estilos/style.css"> 
+     <script src="https://unpkg.com/imask" defer></script>   
+    <script src="script/script.js" defer></script>
+    <title>Clientes</title>
+
+
+
+
+</head>
+
+<body>
+<button class="botao-sair" onclick="voltar()">voltar</button>
+        
+    <div class="principal">
+
+        <h2>Clientes</h2>
+
+       <img src="logoponte.png" alt="imagem">
+   
+        <form>            
+            <br><label>Pessoal:</label>
+            <input type="text" id="pes" name="pes"><br>
+            <label>Data de Nascimento:</label>
+            <input type="text" id="data" name="data">
+             <label>CPF:</label>
+             <input type="text" id="cpf" maxlength="14" name="cpf">
+             <label>Responsável:</label>
+             <input type="text" id="resp" name="resp">
+
+            <br><input type="button" value=" CADASTRAR "  onclick="salvarprodutos()">
+        </form>
+        
+
+
+    </div>
+    
+        
+    </body>
+
+    </html>
